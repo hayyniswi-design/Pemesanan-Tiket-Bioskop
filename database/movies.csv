@@ -1,0 +1,6 @@
+id,judul,genre,durasi,harga,studio,jadwal
+1,Avengers,Action,180,50000,Studio 1,"10:00,13:00,16:00,19:00,21:00"
+2,Frozen,Animation,120,45000,Studio 2,"09:00,11:00,14:00,17:00,20:00"
+3,Interstellar,Sci-Fi,169,60000,Studio 3,"08:00,12:00,15:00,18:00,21:00"
+4,Conjuring,Horror,112,55000,Studio 4,"10:30,13:30,16:30,19:30,22:00"
+5,Spiderman,Action,148,65000,Studio 5,"09:30,12:30,15:30,18:30,21:30"
